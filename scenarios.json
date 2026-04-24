@@ -1,0 +1,20 @@
+{
+  "scenario_01": {
+    "name": "The Phantom Leak",
+    "initial_event": "50k customer emails found on a dark web forum.",
+    "discovery_clue": "Server logs show a spike in traffic at 3 AM from an unknown IP.",
+    "hidden_root_cause": "Unpatched SQL Server"
+  },
+  "scenario_02": {
+    "name": "Ransomware Lockdown",
+    "initial_event": "Employees report they cannot access files; a 'Pay 10 BTC' message is on every screen.",
+    "discovery_clue": "The encryption started from a laptop belonging to the Marketing Manager.",
+    "hidden_root_cause": "Phishing Email"
+  },
+  "scenario_03": {
+    "name": "The Accidental Exposure",
+    "initial_event": "A tech blogger tweets a link to a public Google Drive containing internal salary data.",
+    "discovery_clue": "The folder permissions were changed by an automated backup script last night.",
+    "hidden_root_cause": "Cloud Misconfiguration"
+  }
+}
